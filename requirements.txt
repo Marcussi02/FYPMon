@@ -1,0 +1,20 @@
+av
+ffmpeg
+matplotlib
+opencv-python
+pandas
+pre-commit
+pyyaml
+PyQt5
+path
+scipy
+scikit-learn
+shapely
+torch==1.13.1
+torchvision
+tqdm
+dlib
+# https://download.pytorch.org/whl/torch/
+# pip install https://download.pytorch.org/whl/cu117/torch-1.13.1%2Bcu117-cp37-cp37m-win_amd64.whl
+# pip install "C:\Users\jiazh\Downloads\dlib-19.22.99-cp37-cp37m-win_amd64.whl"
+# https://github.com/sachadee/Dlib
